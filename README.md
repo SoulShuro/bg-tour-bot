@@ -22,3 +22,11 @@ Telegram-бот для поиска дешёвых туров через [bgoper
 ```bash
 git clone https://github.com/<твой-логин>/tour-bot.git
 cd tour-bot
+
+### 2. Устанавливаем зависимости
+```bash
+python -m venv venv
+source venv/bin/activate   # Linux/Mac
+venv\Scripts\activate      # Windows
+
+pip install -r requirements.txt
